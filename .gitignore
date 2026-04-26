@@ -1,0 +1,17 @@
+Library/
+Temp/
+Obj/
+Logs/
+Build/
+Builds/
+UserSettings/
+MemoryCaptures/
+
+*.apk
+*.aab
+*.unitypackage
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj

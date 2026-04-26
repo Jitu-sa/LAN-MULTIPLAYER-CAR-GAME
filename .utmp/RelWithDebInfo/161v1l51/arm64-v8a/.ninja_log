@@ -1,0 +1,12 @@
+# ninja log v5
+117	1395	7813894329801517	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	84b96e8e208f6e58
+1397	2054	7813894335652421	E:/UNITY/UNITY PROJECTS/LAN MULTIPLAYER CAR GAME/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/161v1l51/obj/arm64-v8a/libswappywrapper.so	d830564ebf8a0f69
+76	2768	7813894343592619	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	602043ce09fc88fd
+29	2801	7813894343862559	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	cfa954c9b3195e36
+2	2815	7813894344012569	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	9075486afb493fdf
+97	2826	7813894344153085	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	f25ea198d5e94d87
+12	2899	7813894345013790	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	d626d98d39e14426
+88	2906	7813894345093807	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	17fb2968c1a42bdd
+36	3077	7813894346845342	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	a6cce000f32b6dc2
+21	3149	7813894347566341	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	548541cc81c0dd94
+3150	3252	7813894348635835	E:/UNITY/UNITY PROJECTS/LAN MULTIPLAYER CAR GAME/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/161v1l51/obj/arm64-v8a/libgame.so	8607c5ada9309365
